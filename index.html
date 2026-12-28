@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satvik Bhojan | Ghar Jevu Swad, Prem Thi Banavelu — Gujarati Cloud Kitchen</title>
+  <meta name="description" content="Order fresh, hygienic, homemade-style Gujarati thalis, daily tiffins, methi theplas, bajra bhakris, snacks and special combos in Ahmedabad. Convenient WhatsApp ordering.">
+  <meta name="keywords" content="Satvik Bhojan, Gujarati tiffin service Ahmedabad, homemade Gujarati food, Gujarati thali, methi thepla combo, bajra bhakri, dhokla snacks, corporate lunch Ahmedabad">
+  <meta name="author" content="Satvik Bhojan">
+  <meta name="theme-color" content="#285B3A">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Satvik Bhojan — Ghar Jevu Swad, Prem Thi Banavelu.">
+  <meta property="og:description" content="Authentic homemade Gujarati thalis, daily tiffins, combos and fresh traditional snacks prepared hygienically in Ahmedabad.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero/hero-thali.jpg">
+
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="gu" href="index.html?lang=gu">
+  <link rel="alternate" hreflang="hi" href="index.html?lang=hi">
+
+  <link rel="icon" type="image/svg+xml" href="images/brand/logo-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/favicon-180.png">
+
+  <!-- Google Fonts: Fraunces + DM Sans + Kalam + Gujarati & Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Kalam:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 + Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+
+  <!-- Satvik Bhojan Design System -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==================== Announcement Bar ==================== -->
+  <div class="top-strip">
+    <div class="container d-flex flex-wrap justify-content-center justify-content-md-between align-items-center gap-2 text-center">
+      <div>
+        <i class="bi bi-flower1 text-warning me-1"></i>
+        <span data-i18n="strip.home">Fresh Lunch &amp; Dinner prepared daily in Ahmedabad • 100% Pure Vegetarian</span>
+      </div>
+      <div class="d-none d-md-block">
+        <a href="tiffin-service.html"><span data-i18n="strip.homeLink">Monthly Tiffin Plans Available</span> <i class="bi bi-arrow-right-short"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== Sticky Header & Navigation ==================== -->
+  <header class="site-navbar sticky-top">
+    <nav class="navbar navbar-expand-xl py-0" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand brand-wrap me-2" href="index.html" aria-label="Satvik Bhojan — Home">
+          <img src="images/brand/logo-horizontal.svg" alt="Satvik Bhojan — Authentic Gujarati Homemade" class="site-logo-desktop d-none d-sm-block" width="220" height="45">
+          <img src="images/brand/logo-compact.svg" alt="Satvik Bhojan" class="site-logo-mobile d-sm-none" width="160" height="41">
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <!-- Language switcher injected here by js/translations.js -->
+          <button type="button" class="cart-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Open shopping cart">
+            <i class="bi bi-bag-fill text-leaf"></i>
+            <span class="d-none d-sm-inline" data-i18n="nav.cart">Cart</span>
+            <span class="cart-badge js-cart-count">0</span>
+          </button>
+          <a href="#" class="btn btn-whatsapp header-wa-btn d-none d-lg-inline-flex" data-wa-link data-wa-key="whatsappTemplates.generic">
+            <i class="bi bi-whatsapp"></i>
+            <span class="d-none d-xxl-inline" data-i18n="nav.orderWa">Order on WhatsApp</span>
+            <span class="d-xxl-none">WhatsApp</span>
+          </a>
+          <button class="navbar-toggler border-0 shadow-none p-2" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-2 text-leaf"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2 mt-3 mt-xl-0" id="mainNavbar">
+          <ul class="navbar-nav mx-auto gap-xl-1">
+            <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html" data-i18n="nav.menu">Our Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="tiffin-service.html" data-i18n="nav.tiffin">Tiffin Service</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html" data-i18n="uiTransform.navGallery">Kitchen Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+          <div class="d-lg-none pt-3 border-top mt-2">
+            <a href="#" class="btn btn-whatsapp w-100" data-wa-link data-wa-key="whatsappTemplates.generic">
+              <i class="bi bi-whatsapp"></i> <span data-i18n="nav.orderWa">Order on WhatsApp</span>
+            </a>
+          </div>
+          <!-- Mobile language switcher injected by js/translations.js -->
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 1. Editorial Hero Section ==================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="script-kicker">
+              <i class="bi bi-flower2"></i>
+              <span data-i18n="uiTransform.heroScript">Authentic Homemade Gujarati Food</span>
+            </span>
+            <h1 class="hero-title">
+              <span data-i18n="uiTransform.heroTitleStart">Ghar Jevu Swad, </span><span class="highlight" data-i18n="uiTransform.heroTitleHighlight">Prem Thi Banavelu.</span>
+            </h1>
+            <p class="hero-lead" data-i18n="uiTransform.heroLead">
+              Wholesome, hygienic and freshly prepared Gujarati thalis, daily tiffin services and classic snacks — crafted with traditional taste and homely care in Ahmedabad.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="menu.html" class="btn btn-leaf btn-lg">
+                <i class="bi bi-journal-richtext"></i> <span data-i18n="common.exploreMenu">Explore Our Menu</span>
+              </a>
+              <a href="#" class="btn btn-outline-leaf btn-lg" data-wa-link data-wa-key="whatsappTemplates.generic">
+                <i class="bi bi-whatsapp"></i> <span data-i18n="common.orderWa">Order on WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="hero-trust-row">
+              <div class="hero-trust-item">
+                <i class="bi bi-check-circle-fill"></i>
+                <span data-i18n="hero.trust1">100% Pure Veg</span>
+              </div>
+              <div class="hero-trust-item">
+                <i class="bi bi-droplet-half"></i>
+                <span data-i18n="hero.trust2">Low-Oil Homestyle</span>
+              </div>
+              <div class="hero-trust-item">
+                <i class="bi bi-shield-check"></i>
+                <span data-i18n="hero.trust3">Hygienic Kitchen</span>
+              </div>
+              <div class="hero-trust-item">
+                <i class="bi bi-clock-fill"></i>
+                <span data-i18n="hero.trust4">Daily Fresh Batches</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-media-wrap">
+              <div id="heroFoodCarousel" class="carousel slide carousel-fade hero-showcase-frame" data-bs-ride="carousel" data-bs-interval="4800">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="images/hero/hero-thali.jpg" alt="Fresh homemade Gujarati Thali with rotli, dal, kadhi, sabzi, rice, dhokla and chaas" width="800" height="600">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/hero/daily-fresh.jpg" alt="Daily freshly packed stainless steel Gujarati tiffin lunch dabbas" width="800" height="600">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="images/menu/breakfast-combo.jpg" alt="Gujarati breakfast spread with fafda, khaman dhokla, methi thepla and masala chai" width="800" height="600">
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-float-card hero-float-top">
+                <div class="float-icon" style="background: var(--sb-yellow-soft); color: var(--sb-yellow-dark);">
+                  <i class="bi bi-fire"></i>
+                </div>
+                <div>
+                  <strong class="d-block small lh-sm" data-i18n="hero.floatTopTitle">Cooked Fresh Daily</strong>
+                  <span class="text-muted" style="font-size: 0.74rem;" data-i18n="hero.floatTopSub">Lunch &amp; Dinner Slots</span>
+                </div>
+              </div>
+
+              <div class="hero-float-card hero-float-bottom">
+                <div class="float-icon" style="background: var(--sb-pink-soft); color: var(--sb-pink);">
+                  <i class="bi bi-heart-fill"></i>
+                </div>
+                <div>
+                  <strong class="d-block small lh-sm" data-i18n="hero.floatBottomTitle">Loved in Ahmedabad</strong>
+                  <span class="text-muted" style="font-size: 0.74rem;" data-i18n="hero.floatBottomSub">Office &amp; Home Tiffins</span>
+                </div>
+              </div>
+
+              <div class="hero-carousel-dots" id="heroCarouselDots">
+                <button type="button" data-bs-target="#heroFoodCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroFoodCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroFoodCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Wave: Light Background → White -->
+    <div class="wave-divider" style="background: var(--sb-light);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#FFFFFF" d="M0,28 C320,64 680,0 1080,36 C1260,52 1380,38 1440,24 L1440,60 L0,60 Z"></path></svg>
+    </div>
+
+    <!-- ==================== 2. Food Categories (7 Large Image Cards) ==================== -->
+    <section class="section-pad bg-white-band" id="categories">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+          <div>
+            <span class="eyebrow eyebrow-mustard"><i class="bi bi-grid-fill"></i> <span data-i18n="categoriesSection.eyebrow">Our Food Categories</span></span>
+            <h2 class="section-title mb-1" data-i18n="categoriesSection.title">Explore Our Homemade Kitchen</h2>
+            <p class="section-subtitle mb-0" data-i18n="categoriesSection.subtitle">From traditional Gujarati thalis to daily tiffins and evening farsan — pick what you crave today.</p>
+          </div>
+          <a href="menu.html" class="link-editorial">
+            <span data-i18n="common.viewFullMenu">View Full Menu</span> <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="row g-4 justify-content-center" id="homeCategoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Wave: White → Rich Dark Pink Showcase -->
+    <div class="wave-divider" style="background: var(--sb-white);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#A83262" d="M0,36 C360,0 740,68 1120,26 C1290,10 1390,26 1440,36 L1440,60 L0,60 Z"></path></svg>
+    </div>
+
+    <!-- ==================== 3. Featured Food Products (Dark Pink Band) ==================== -->
+    <section class="section-pad featured-pink-band" id="featured-menu">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+          <div>
+            <span class="eyebrow eyebrow-on-pink"><i class="bi bi-stars"></i> <span data-i18n="uiTransform.featuredEyebrow">Signature Dishes</span></span>
+            <h2 class="section-title mb-1" data-i18n="uiTransform.featuredTitle">Fresh From Our Gujarati Kitchen</h2>
+            <p class="section-subtitle mb-0" data-i18n="uiTransform.featuredSubtitle">Handpicked customer favourites cooked fresh in small batches. Select your quantity and add directly to your cart.</p>
+          </div>
+          <button type="button" class="btn btn-mustard" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+            <i class="bi bi-bag-check-fill"></i> <span data-i18n="common.viewCart">View Cart</span> (<span class="js-cart-count">0</span>)
+          </button>
+        </div>
+
+        <div class="row g-4" id="bestSellersGrid"></div>
+
+        <div class="text-center mt-5">
+          <a href="menu.html" class="btn btn-outline-white btn-lg">
+            <span data-i18n="common.exploreMenu">Explore Our Menu</span> <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave: Dark Pink → Light Background -->
+    <div class="wave-divider" style="background: var(--sb-pink);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#FFF9F2" d="M0,22 C380,66 760,0 1160,38 C1310,50 1395,38 1440,26 L1440,60 L0,60 Z"></path></svg>
+    </div>
+
+    <!-- ==================== 4. Interactive Special Combos Builder ==================== -->
+    <section class="section-pad bg-light-band" id="special-combos">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 680px;">
+          <span class="eyebrow"><i class="bi bi-box2-heart-fill"></i> <span data-i18n="uiTransform.combos.eyebrow">Mix &amp; Match Meals</span></span>
+          <h2 class="section-title" data-i18n="uiTransform.combos.title">Special Gujarati Food Combos</h2>
+          <p class="section-subtitle mx-auto" data-i18n="uiTransform.combos.subtitle">Choose your favourite combo, adjust item quantities, see the live total and add directly to your cart.</p>
+        </div>
+
+        <div id="comboBuilderMount" class="reveal"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. Tiffin Subscription Section (6 Plans) ==================== -->
+    <section class="section-pad bg-white-band" id="tiffin-plans">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+          <div>
+            <span class="eyebrow eyebrow-green"><i class="bi bi-calendar2-check-fill"></i> <span data-i18n="tiffinPage.plansEyebrow">Flexible Plans</span></span>
+            <h2 class="section-title mb-1" data-i18n="tiffinPage.plansTitle">Choose the Plan That Fits Your Routine</h2>
+            <p class="section-subtitle mb-0" data-i18n="tiffinPage.plansSubtitle">Daily, weekly and monthly homemade Gujarati tiffin plans with convenient WhatsApp enquiry.</p>
+          </div>
+          <a href="tiffin-service.html" class="link-editorial">
+            <span data-i18n="dailyFresh.ctaPlans">Explore Tiffin Plans</span> <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="row g-4 justify-content-center" id="subscriptionPlansGrid"></div>
+      </div>
+    </section>
+
+    <!-- Wave: White → Warm Golden Storytelling Band -->
+    <div class="wave-divider" style="background: var(--sb-white);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#FBF0D1" d="M0,32 C340,68 720,0 1120,34 C1280,48 1390,34 1440,22 L1440,60 L0,60 Z"></path></svg>
+    </div>
+
+    <!-- ==================== 6. Our Story & Food Experience ==================== -->
+    <section class="section-pad story-band" id="our-story">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <div class="story-collage pb-4 pe-lg-3">
+              <div class="story-img-card">
+                <img src="images/hero/hero-thali.jpg" alt="Traditional homemade Gujarati thali representing Satvik Bhojan food culture" loading="lazy">
+              </div>
+              <div class="story-accent-card">
+                <img src="images/kitchen/fresh-ingredients.jpg" alt="Fresh morning vegetables and whole spices prepared in RO water" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <span class="script-kicker"><i class="bi bi-heart-fill"></i> <span data-i18n="uiTransform.storyEyebrow">Our Story &amp; Food Experience</span></span>
+            <h2 class="section-title fst-italic" data-i18n="uiTransform.storyTitle">Rooted in Traditional Gujarati Food Culture</h2>
+            <p class="mb-3" style="color: var(--sb-text-soft);" data-i18n="uiTransform.storyP1">
+              At Satvik Bhojan, cooking is more than a daily routine — it is the warmth of serving fresh, nourishing food just like home. From sourcing crisp morning vegetables to rolling soft rotlis on the tawa, every step honours traditional Gujarati kitchens.
+            </p>
+            <p class="mb-4" style="color: var(--sb-text-soft);" data-i18n="uiTransform.storyP2">
+              Whether you order a single comforting thali, a weekly tiffin dabba, or fresh evening farsan, your meal is cooked cleanly in small batches with balanced seasoning and packed neatly to arrive fresh.
+            </p>
+            <ul class="check-list mb-4">
+              <li><i class="bi bi-check-circle-fill"></i><span><strong data-i18n="healthyPromise.p1Title">Zero Artificial Colours or Soda:</strong> <span data-i18n="healthyPromise.p1Desc">Clean natural spices, turmeric, hing and fresh herbs only.</span></span></li>
+              <li><i class="bi bi-check-circle-fill"></i><span><strong data-i18n="healthyPromise.p3Title">Whole Grains &amp; Seasonal Produce:</strong> <span data-i18n="healthyPromise.p3Desc">Chakki whole wheat, bajra, jowar and fresh morning-sourced vegetables.</span></span></li>
+            </ul>
+            <a href="about.html" class="link-editorial">
+              <span data-i18n="uiTransform.storyCta">Read Our Full Story</span> <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. Kitchen Gallery: A Peek Inside Our Kitchen ==================== -->
+    <section class="section-pad bg-white-band" id="kitchen-experience">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 680px;">
+          <span class="eyebrow eyebrow-mustard">
+            <i class="bi bi-camera-video-fill"></i> <span data-i18n="kitchenSection.eyebrow">Behind The Scenes</span>
+          </span>
+          <h2 class="section-title" data-i18n="uiTransform.kitchenTitle">A Peek Inside Our Kitchen</h2>
+          <p class="section-subtitle mx-auto" data-i18n="kitchenSection.subtitle">
+            Good food starts with a clean kitchen. Take a look at how we prepare your favourite Gujarati meals with freshness, care and attention to hygiene.
+          </p>
+        </div>
+
+        <!-- Featured Kitchen Video Showcase -->
+        <div class="mb-5 reveal" id="featuredVideoCard"></div>
+
+        <!-- Video Category Filters & Grid -->
+        <div class="filter-pills-scroll mb-4 reveal justify-content-lg-center" id="kitchenVideoFilters" role="tablist" aria-label="Filter kitchen videos by category"></div>
+        <div class="row g-4" id="kitchenVideoGrid"></div>
+
+        <div class="text-center mt-4 d-none" id="kitchenViewAllWrap">
+          <button type="button" class="btn btn-outline-leaf" id="kitchenViewAllBtn" onclick="KitchenGallery.toggleShowAll()">
+            <i class="bi bi-collection-play-fill"></i> <span data-i18n="kitchenSection.viewAllVideos">View All Videos</span>
+          </button>
+        </div>
+
+        <p class="small text-muted text-center mt-3 mb-5">
+          <i class="bi bi-info-circle me-1 text-leaf"></i>
+          <span data-i18n="kitchenSection.authenticityNote">Note: Placeholder clips shown until our real kitchen shoot MP4 videos are uploaded. No stock kitchen footage is used.</span>
+        </p>
+
+        <!-- Photo Gallery with Lightbox -->
+        <div class="pt-4 border-top" style="border-color: var(--sb-cream-border) !important;">
+          <div class="text-center mx-auto mb-4 reveal" style="max-width: 620px;">
+            <span class="eyebrow eyebrow-green"><i class="bi bi-images"></i> <span data-i18n="kitchenSection.photoEyebrow">Real Kitchen Moments</span></span>
+            <h3 class="h3 font-display mb-1" data-i18n="kitchenSection.photoTitle">Inside Our Kitchen — Photo Gallery</h3>
+          </div>
+          <div class="row g-3" id="kitchenPhotoGrid"></div>
+          <div class="text-center mt-4">
+            <a href="gallery.html" class="link-editorial">
+              <span data-i18n="uiTransform.viewFullGallery">View Full Kitchen Gallery</span> <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Geometric Decorative Divider -->
+    <div class="sawtooth-divider" aria-hidden="true"></div>
+
+    <!-- ==================== 8. Why Choose Satvik Bhojan (6-Column Open USP Strip) ==================== -->
+    <section class="section-pad bg-light-band" id="why-choose-us">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 660px;">
+          <span class="eyebrow eyebrow-green"><i class="bi bi-shield-fill-check"></i> <span data-i18n="why.eyebrow">Why Choose Us</span></span>
+          <h2 class="section-title" data-i18n="uiTransform.whyTitle">Why Choose Satvik Bhojan?</h2>
+          <p class="section-subtitle mx-auto" data-i18n="uiTransform.whySubtitle">Every meal we prepare stays true to honest homemade Gujarati cooking — fresh, clean and full of care.</p>
+        </div>
+
+        <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-6">
+          <div class="col usp-col reveal">
+            <div class="usp-open-item">
+              <div class="usp-circle-icon"><i class="bi bi-fire"></i></div>
+              <h3 data-i18n="uiTransform.why6.c1Title">Freshly Prepared Food</h3>
+              <p data-i18n="uiTransform.why6.c1Desc">Cooked in small batches before lunch and dinner slots — never reheated leftovers.</p>
+            </div>
+          </div>
+          <div class="col usp-col reveal">
+            <div class="usp-open-item">
+              <div class="usp-circle-icon"><i class="bi bi-award-fill"></i></div>
+              <h3 data-i18n="uiTransform.why6.c2Title">Authentic Gujarati Taste</h3>
+              <p data-i18n="uiTransform.why6.c2Desc">Balanced traditional flavours of dal, kadhi, seasonal sabzi, thepla and bhakri.</p>
+            </div>
+          </div>
+          <div class="col usp-col reveal">
+            <div class="usp-open-item">
+              <div class="usp-circle-icon"><i class="bi bi-basket2-fill"></i></div>
+              <h3 data-i18n="uiTransform.why6.c3Title">Quality Ingredients</h3>
+              <p data-i18n="uiTransform.why6.c3Desc">Fresh seasonal vegetables, chakki wheat flour, trusted oils and aromatic spices.</p>
+            </div>
+          </div>
+          <div class="col usp-col reveal">
+            <div class="usp-open-item">
+              <div class="usp-circle-icon"><i class="bi bi-shield-check"></i></div>
+              <h3 data-i18n="uiTransform.why6.c4Title">Hygienic Preparation</h3>
+              <p data-i18n="uiTransform.why6.c4Desc">Clean pure-veg kitchen setup, RO water and neat food-grade packaging.</p>
+            </div>
+          </div>
+          <div class="col usp-col reveal">
+            <div class="usp-open-item">
+              <div class="usp-circle-icon"><i class="bi bi-house-heart-fill"></i></div>
+              <h3 data-i18n="uiTransform.why6.c5Title">Homemade Food Experience</h3>
+              <p data-i18n="uiTransform.why6.c5Desc">Light on oil and gentle on digestion — crafted the way we cook for our family.</p>
+            </div>
+          </div>
+          <div class="col usp-col reveal">
+            <div class="usp-open-item">
+              <div class="usp-circle-icon"><i class="bi bi-whatsapp"></i></div>
+              <h3 data-i18n="uiTransform.why6.c6Title">Convenient WhatsApp Ordering</h3>
+              <p data-i18n="uiTransform.why6.c6Desc">Add dishes to cart and confirm availability or delivery charges directly on WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8B. Instagram Reels Showcase (Latest 5 Reels) ==================== -->
+    <section class="section-pad ig-reels-band" id="instagram-reels">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 mb-md-5 reveal">
+          <div style="max-width: 640px;">
+            <span class="eyebrow">
+              <i class="bi bi-instagram"></i> <span data-i18n="igReels.eyebrow">Latest On Instagram</span>
+              <span class="d-none ms-1 fw-bold" id="igHandleLabel"></span>
+            </span>
+            <h2 class="section-title mb-1" data-i18n="igReels.title">Fresh From Our Kitchen</h2>
+            <p class="section-subtitle mb-0" data-i18n="igReels.subtitle">Homemade Gujarati goodness, straight from our kitchen to your feed.</p>
+          </div>
+          <a href="#instagram-reels" class="btn btn-pink" data-ig-profile-btn>
+            <i class="bi bi-instagram"></i> <span data-i18n="igReels.followBtn">Follow Us on Instagram</span>
+          </a>
+        </div>
+
+        <div class="ig-reels-grid reveal" id="instagramReelsGrid" aria-label="Latest Instagram Reels from Satvik Bhojan"></div>
+
+        <p class="small text-muted text-center mt-2 mb-0 d-md-none">
+          <i class="bi bi-arrow-left-right me-1 text-pink"></i>
+          <span data-i18n="igReels.swipeHint">Swipe to explore all 5 latest Reels</span>
+        </p>
+
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3 mt-4">
+          <a href="#instagram-reels" class="btn btn-outline-leaf" data-ig-profile-btn>
+            <span data-i18n="igReels.seeMoreBtn">See More on Instagram</span> <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+
+        <p class="small text-muted text-center mt-3 mb-0" id="igStatusNote">
+          <i class="bi bi-info-circle me-1 text-leaf"></i>
+          <span data-i18n="igReels.upcomingNote">Official Instagram Reel links will be connected here once our profile goes live.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 9. Today's Menu & FSSAI Hygiene Trust ==================== -->
+    <section class="section-pad bg-white-band" id="todays-menu">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 reveal">
+          <div>
+            <span class="eyebrow eyebrow-mustard"><i class="bi bi-calendar-day-fill"></i> <span data-i18n="todaysMenu.eyebrow">Fresh Today</span></span>
+            <h2 class="section-title mb-1" data-i18n="todaysMenu.title">Today's Menu &amp; Live Availability</h2>
+            <p class="section-subtitle mb-0" data-i18n="todaysMenu.subtitle">Prepared fresh in small batches right before dispatch. Confirm exact daily sabzi on WhatsApp.</p>
+          </div>
+          <a href="menu.html" class="btn btn-outline-leaf btn-sm">
+            <span data-i18n="common.viewFullMenu">View Full Menu</span> <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+        <div class="row g-4 mb-5" id="todaysMenuGrid"></div>
+
+        <!-- FSSAI Hygiene Panel -->
+        <div class="fssai-panel reveal" id="hygiene-trust">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-4">
+              <div class="fssai-badge-box">
+                <div class="fssai-mark">
+                  <i class="bi bi-shield-check text-leaf"></i> fssai
+                </div>
+                <span class="badge rounded-pill text-bg-warning fw-semibold mb-2 px-3 py-2" data-i18n="fssai.statusLabel">
+                  Registration In Progress — Placeholder
+                </span>
+                <p class="fw-bold small mb-2 js-fssai-number">
+                  FSSAI No.: [To Be Updated Once Issued]
+                </p>
+                <p class="small text-muted mb-0" data-i18n="fssai.note">
+                  Our official FSSAI registration number will be displayed here immediately upon approval. Until then, we strictly follow FSSAI-aligned home-kitchen hygiene and food safety standards.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-8">
+              <span class="eyebrow eyebrow-green"><i class="bi bi-droplet-fill"></i> <span data-i18n="fssai.eyebrow">Food Safety &amp; Transparency</span></span>
+              <h2 class="h2 font-display mb-2" data-i18n="fssai.title">Kitchen Hygiene You Can Trust</h2>
+              <p class="mb-4" data-i18n="fssai.desc">
+                Transparency matters when you trust a kitchen with your family's daily meals. We never use fake certificates — this section holds our editable FSSAI license slot alongside the real kitchen standards we follow daily.
+              </p>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="hygiene-pillar">
+                    <i class="bi bi-stars"></i>
+                    <div>
+                      <h3 class="h6 font-display mb-1" data-i18n="fssai.h1Title">Clean &amp; Sanitized Kitchen</h3>
+                      <p class="small text-muted mb-0" data-i18n="fssai.h1Desc">Daily surface sanitization, covered cooking vessels and dedicated pure-veg prep zone.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="hygiene-pillar">
+                    <i class="bi bi-droplet-half"></i>
+                    <div>
+                      <h3 class="h6 font-display mb-1" data-i18n="fssai.h2Title">Filtered Water Only</h3>
+                      <p class="small text-muted mb-0" data-i18n="fssai.h2Desc">RO/purified water used for washing produce, kneading dough, dal, kadhi and rice.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="hygiene-pillar">
+                    <i class="bi bi-box2-heart-fill"></i>
+                    <div>
+                      <h3 class="h6 font-display mb-1" data-i18n="fssai.h3Title">Safe Food Packaging</h3>
+                      <p class="small text-muted mb-0" data-i18n="fssai.h3Desc">Leak-proof, clean food-grade containers packed neatly with zero mess during transit.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="hygiene-pillar">
+                    <i class="bi bi-flower3"></i>
+                    <div>
+                      <h3 class="h6 font-display mb-1" data-i18n="fssai.h4Title">Fresh Ingredient Commitment</h3>
+                      <p class="small text-muted mb-0" data-i18n="fssai.h4Desc">Same-day vegetables, trusted grocery brands, and clean dry storage rotated regularly.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. Customer Reviews (Authentic & Honest) ==================== -->
+    <section class="section-pad bg-light-band" id="reviews">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 640px;">
+          <span class="eyebrow"><i class="bi bi-chat-heart-fill"></i> <span data-i18n="testimonialsSection.eyebrow">Customer Love</span></span>
+          <h2 class="section-title" data-i18n="testimonialsSection.title">What Ahmedabad Says About Us</h2>
+          <p class="section-subtitle mx-auto" data-i18n="testimonialsSection.subtitle">Real feedback from working professionals, students and families who enjoy our homemade Gujarati meals.</p>
+        </div>
+
+        <div class="row g-4" id="testimonialsGrid"></div>
+
+        <!-- Shown only when real reviews exist in config.js -->
+        <div class="mt-4 p-3 px-4 rounded-4 bg-white border d-none d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3" id="reviewsNoticeBar" style="border-color: var(--sb-cream-border) !important;">
+          <div class="small text-muted">
+            <strong class="text-dark" data-i18n="reviews.googleTitle">Google Business Reviews</strong>:
+            <span data-i18n="reviews.googleDesc">Once our Google Business profile is verified, direct review links and live ratings will appear here.</span>
+          </div>
+          <div class="d-flex flex-wrap gap-2 flex-shrink-0">
+            <button type="button" class="btn btn-leaf btn-sm" onclick="Enhancements.openWriteReview()">
+              <i class="bi bi-pencil-square"></i> <span data-i18n="reviews.writeBtn">Write a Review</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 11. Ordering Platforms & Bulk Banner ==================== -->
+    <section class="section-pad bg-white-band" id="platforms">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 640px;">
+          <span class="eyebrow eyebrow-mustard"><i class="bi bi-bag-heart-fill"></i> <span data-i18n="platformsSection.eyebrow">Easy Ordering</span></span>
+          <h2 class="section-title" data-i18n="platformsSection.title">Order Through Your Favourite Platform</h2>
+          <p class="section-subtitle mx-auto" data-i18n="platformsSection.subtitle">Currently accepting direct orders on WhatsApp with zero extra commission. Partner app listings will go live soon!</p>
+        </div>
+
+        <div class="row g-3 justify-content-center mb-5" id="platformsGrid"></div>
+
+        <!-- Bulk & Corporate Orders Banner -->
+        <div class="bulk-banner reveal mt-4">
+          <div class="row align-items-center g-0">
+            <div class="col-lg-7 p-4 p-md-5">
+              <span class="badge rounded-pill bg-warning fw-bold px-3 py-2 mb-3">
+                <i class="bi bi-building me-1"></i> <span data-i18n="bulkBanner.badge">Corporate &amp; Event Catering</span>
+              </span>
+              <h2 class="font-display display-6 fw-semibold mb-3" data-i18n="bulkBanner.title">
+                Planning an Office Lunch, Team Meeting or Family Function?
+              </h2>
+              <p class="mb-4" data-i18n="bulkBanner.desc">
+                We prepare wholesome bulk Gujarati thalis, corporate lunch dabbas, thepla snack boxes and fresh farsan platters for groups of 10 to 200+ across Ahmedabad. Availability &amp; delivery charges depend on quantity and location.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="bulk-orders.html" class="btn btn-mustard btn-lg">
+                  <i class="bi bi-clipboard-check"></i> <span data-i18n="bulkBanner.ctaQuote">Request Bulk Quote</span>
+                </a>
+                <a href="#" class="btn btn-whatsapp btn-lg" data-wa-link data-wa-key="bulkBanner.waText">
+                  <i class="bi bi-whatsapp"></i> <span data-i18n="bulkBanner.ctaWa">WhatsApp Enquiry</span>
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-5 d-none d-lg-block">
+              <img src="images/menu/special-thali.jpg" alt="Special Gujarati Thali platter for corporate and family bulk orders" class="w-100 h-100 object-fit-cover" style="min-height: 360px;" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 12. Frequently Asked Questions ==================== -->
+    <section class="section-pad bg-light-band" id="faq">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 reveal" style="max-width: 640px;">
+          <span class="eyebrow eyebrow-green"><i class="bi bi-question-circle-fill"></i> <span data-i18n="faqSection.eyebrow">Got Questions?</span></span>
+          <h2 class="section-title" data-i18n="faqSection.title">Frequently Asked Questions</h2>
+          <p class="section-subtitle mx-auto" data-i18n="faqSection.subtitle">Quick answers about our daily tiffins, customization, bulk orders, delivery, pickup and policies.</p>
+        </div>
+        <div class="mx-auto reveal" style="max-width: 820px;">
+          <div class="accordion faq-accordion" id="faqAccordion"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 13. Premium 3-Band Footer ==================== -->
+  <footer class="site-footer">
+    <!-- Band 1: WhatsApp Quick Menu Bar -->
+    <div class="footer-top-bar">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-7 text-center text-lg-start">
+            <h3 class="h4 font-display text-white mb-1" data-i18n="uiTransform.footerCtaTitle">Hungry for Ghar Jevu Gujarati Food?</h3>
+            <p class="small mb-0" style="color: rgba(255,255,255,0.78);" data-i18n="uiTransform.footerCtaSub">Ask for today's fresh lunch &amp; dinner sabzi menu directly on WhatsApp.</p>
+          </div>
+          <div class="col-lg-5 text-center text-lg-end">
+            <a href="#" class="btn btn-mustard btn-lg" data-wa-link data-wa-key="dailyFresh.waText">
+              <i class="bi bi-whatsapp"></i> <span data-i18n="uiTransform.footerCtaBtn">Get Today's Menu</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Band 2: 4-Column Main Grid -->
+    <div class="footer-main">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="brand-wrap mb-3">
+              <img src="images/brand/logo-horizontal-light.svg" alt="Satvik Bhojan — Authentic Gujarati Homemade" class="site-logo-footer" width="240" height="49">
+            </div>
+            <p class="small mb-3" style="color: rgba(255,255,255,0.78); max-width: 330px;" data-i18n="brand.footerDesc">
+              Serving healthy, hygienic, homemade-style Gujarati tiffins, thalis and fresh traditional snacks crafted with love in Ahmedabad, Gujarat.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="#" class="social-circle" data-social="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="social-circle" data-social="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-circle" data-wa-link data-wa-key="whatsappTemplates.generic" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <h5 data-i18n="common.quickLinks">Quick Links</h5>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+              <li><a href="menu.html" data-i18n="nav.menu">Our Menu</a></li>
+              <li><a href="tiffin-service.html" data-i18n="nav.tiffin">Tiffin Service</a></li>
+              <li><a href="bulk-orders.html" data-i18n="nav.bulk">Bulk Orders</a></li>
+              <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+              <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <h5 data-i18n="uiTransform.footerCatsHeading">Food Categories</h5>
+            <ul class="footer-links">
+              <li><a href="menu.html?cat=tiffin-lunch&search=Thali" data-i18n="homeCategories.gujarati-thali.title">Gujarati Thali</a></li>
+              <li><a href="menu.html?cat=tiffin-lunch" data-i18n="homeCategories.lunch-tiffin.title">Lunch Tiffin</a></li>
+              <li><a href="menu.html?cat=tiffin-dinner" data-i18n="homeCategories.dinner-tiffin.title">Dinner Tiffin</a></li>
+              <li><a href="menu.html?cat=thepla" data-i18n="homeCategories.thepla-combos.title">Thepla &amp; Combos</a></li>
+              <li><a href="menu.html?cat=bhakri" data-i18n="homeCategories.bhakri-combos.title">Bhakri &amp; Combos</a></li>
+              <li><a href="menu.html?cat=snacks" data-i18n="homeCategories.gujarati-snacks.title">Gujarati Snacks</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 col-lg-3">
+            <h5 data-i18n="uiTransform.footerTimingsHeading">Timings &amp; Contact</h5>
+            <ul class="footer-links small">
+              <li class="d-flex gap-2 align-items-start">
+                <i class="bi bi-geo-alt-fill text-warning mt-1"></i>
+                <span><span class="js-address-line1"></span>, <span class="js-address-line2"></span></span>
+              </li>
+              <li class="d-flex gap-2 align-items-center">
+                <i class="bi bi-whatsapp text-warning"></i>
+                <a href="#" data-wa-link data-wa-key="whatsappTemplates.generic" class="js-wa-display"></a>
+              </li>
+              <li class="d-flex gap-2 align-items-center">
+                <i class="bi bi-envelope-fill text-warning"></i>
+                <span class="js-email-display"></span>
+              </li>
+              <li class="d-flex gap-2 align-items-start">
+                <i class="bi bi-clock-fill text-warning mt-1"></i>
+                <span class="js-hours"></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Band 3: Compliance & Policies Strip -->
+    <div class="container">
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center text-md-start">
+        <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap">
+          <span class="veg-indicator" title="100% Pure Vegetarian"></span>
+          <span>&copy; <span class="js-current-year">2026</span> <strong class="text-white js-brand-name">Satvik Bhojan</strong>. <span data-i18n="common.allRights">All rights reserved.</span></span>
+        </div>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <span class="js-fssai-number"></span>
+          <a href="tiffin-service.html#policies" data-i18n="uiTransform.footerPoliciesLink">Delivery &amp; Policies</a>
+          <a href="index.html#faq" data-i18n="uiTransform.footerFaqLink">FAQs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS + App Modules -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/config.js"></script>
+  <script src="js/security.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/translations-enhancements.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/enhancements.js"></script>
+  <script src="js/kitchen-gallery.js"></script>
+  <script src="js/instagram-reels.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Sync custom pill dots with Bootstrap Hero Carousel
+    document.addEventListener("DOMContentLoaded", () => {
+      const heroCarousel = document.getElementById("heroFoodCarousel");
+      const dots = document.querySelectorAll("#heroCarouselDots button");
+      if (heroCarousel && dots.length) {
+        heroCarousel.addEventListener("slid.bs.carousel", (e) => {
+          dots.forEach((btn, idx) => btn.classList.toggle("active", idx === e.to));
+        });
+      }
+    });
+  </script>
+</body>
+</html>

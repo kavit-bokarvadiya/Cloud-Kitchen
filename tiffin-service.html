@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily &amp; Monthly Tiffin Service | Satvik Bhojan Ahmedabad</title>
+  <meta name="description" content="Subscribe to healthy homemade Gujarati lunch and dinner tiffin plans in Ahmedabad. Daily, weekly and monthly tiffin subscriptions with flexible pause options and WhatsApp booking.">
+  <meta name="theme-color" content="#285B3A">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="alternate" hreflang="en" href="tiffin-service.html">
+  <link rel="alternate" hreflang="gu" href="tiffin-service.html?lang=gu">
+  <link rel="alternate" hreflang="hi" href="tiffin-service.html?lang=hi">
+  <link rel="icon" type="image/svg+xml" href="images/brand/logo-mark.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/brand/favicon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Kalam:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="top-strip">
+    <div class="container d-flex flex-wrap justify-content-center justify-content-md-between align-items-center gap-2 text-center">
+      <div><i class="bi bi-calendar-heart-fill text-warning me-1"></i> <span data-i18n="strip.tiffin">Rotating Weekly Gujarati Menu • Fresh Lunch &amp; Dinner Tiffins</span></div>
+      <div class="d-none d-md-block"><a href="#delivery-info"><span data-i18n="strip.tiffinLink">Check Delivery Areas</span> <i class="bi bi-arrow-right-short"></i></a></div>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-navbar sticky-top">
+    <nav class="navbar navbar-expand-xl py-0" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="navbar-brand brand-wrap me-2" href="index.html" aria-label="Satvik Bhojan — Home">
+          <img src="images/brand/logo-horizontal.svg" alt="Satvik Bhojan — Authentic Gujarati Homemade" class="site-logo-desktop d-none d-sm-block" width="220" height="45">
+          <img src="images/brand/logo-compact.svg" alt="Satvik Bhojan" class="site-logo-mobile d-sm-none" width="160" height="41">
+        </a>
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button type="button" class="cart-btn" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Open shopping cart">
+            <i class="bi bi-bag-fill text-leaf"></i>
+            <span class="d-none d-sm-inline" data-i18n="nav.cart">Cart</span>
+            <span class="cart-badge js-cart-count">0</span>
+          </button>
+          <a href="#" class="btn btn-whatsapp header-wa-btn d-none d-lg-inline-flex" data-wa-link data-wa-key="whatsappTemplates.generic">
+            <i class="bi bi-whatsapp"></i>
+            <span class="d-none d-xxl-inline" data-i18n="nav.orderWa">Order on WhatsApp</span>
+            <span class="d-xxl-none">WhatsApp</span>
+          </a>
+          <button class="navbar-toggler border-0 shadow-none p-2" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-2 text-leaf"></i>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse order-lg-2 mt-3 mt-xl-0" id="mainNavbar">
+          <ul class="navbar-nav mx-auto gap-xl-1">
+            <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav.home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html" data-i18n="nav.menu">Our Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="tiffin-service.html" data-i18n="nav.tiffin">Tiffin Service</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html" data-i18n="nav.about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html" data-i18n="uiTransform.navGallery">Kitchen Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+          <div class="d-lg-none pt-3 border-top mt-2">
+            <a href="#" class="btn btn-whatsapp w-100" data-wa-link data-wa-key="whatsappTemplates.generic"><i class="bi bi-whatsapp"></i> <span data-i18n="nav.orderWa">Order on WhatsApp</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Editorial Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="breadcrumb" class="mb-2">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a href="index.html" data-i18n="common.homeCrumb">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page" data-i18n="tiffinPage.crumb">Tiffin Service</li>
+          </ol>
+        </nav>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="script-kicker"><i class="bi bi-box-seam-fill"></i> <span data-i18n="tiffinPage.eyebrow">Daily &amp; Monthly Tiffins</span></span>
+            <h1 class="display-4 font-display fw-semibold mb-3" data-i18n="tiffinPage.title">Healthy Homemade Tiffin Plans in Ahmedabad</h1>
+            <p class="section-subtitle mb-4" data-i18n="tiffinPage.subtitle">
+              Designed for working professionals, students, senior citizens and busy families who want clean, light, freshly prepared Gujarati meals every day without cooking stress.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#plans" class="btn btn-leaf btn-lg" data-i18n="tiffinPage.ctaPlans">View Subscription Plans</a>
+              <a href="#tiffin-form" class="btn btn-outline-leaf btn-lg"><i class="bi bi-whatsapp"></i> <span data-i18n="tiffinPage.ctaEnquiry">Start Tiffin Enquiry</span></a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="story-img-card">
+              <img src="images/hero/daily-fresh.jpg" alt="Fresh stainless steel Gujarati tiffin lunch dabbas" class="w-100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave: Light Background → White -->
+    <div class="wave-divider" style="background: var(--sb-light);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#FFFFFF" d="M0,28 C320,64 680,0 1080,36 C1260,52 1380,38 1440,24 L1440,60 L0,60 Z"></path></svg>
+    </div>
+
+    <!-- 2. Subscription Plans Grid (6 Plans) -->
+    <section class="section-pad bg-white-band" id="plans">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 660px;">
+          <span class="eyebrow eyebrow-mustard"><i class="bi bi-calendar2-check-fill"></i> <span data-i18n="tiffinPage.plansEyebrow">Flexible Plans</span></span>
+          <h2 class="section-title" data-i18n="tiffinPage.plansTitle">Choose the Plan That Fits Your Routine</h2>
+          <p class="section-subtitle mx-auto" data-i18n="tiffinPage.plansSubtitle">
+            Pricing below are editable placeholder rates. Final delivery charges depend on distance from our Ahmedabad kitchen.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center" id="subscriptionPlansGrid"></div>
+
+        <!-- Subscriber Quick Actions -->
+        <div class="mt-5 p-4 p-md-5 rounded-4 bg-light-band border d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3" style="border-color: var(--sb-yellow-border) !important;">
+          <div>
+            <h3 class="h5 font-display mb-1">
+              <i class="bi bi-person-check-fill text-leaf me-2"></i><span data-i18n="tiffinExtra.manageTitle">Already a Tiffin Subscriber?</span>
+            </h3>
+            <p class="small text-muted mb-0" data-i18n="tiffinExtra.manageDesc">
+              Easily pause your upcoming meal or enquire about renewing your plan directly on WhatsApp.
+            </p>
+          </div>
+          <div class="d-flex flex-wrap gap-2 flex-shrink-0">
+            <a href="#" class="btn btn-outline-leaf btn-sm" data-wa-link data-wa-key="tiffinExtra.pauseWa">
+              <i class="bi bi-pause-circle"></i> <span data-i18n="tiffinExtra.pauseBtn">Pause Subscription</span>
+            </a>
+            <a href="#" class="btn btn-whatsapp btn-sm" data-wa-link data-wa-key="tiffinExtra.renewWa">
+              <i class="bi bi-arrow-repeat"></i> <span data-i18n="tiffinExtra.renewBtn">Renewal Enquiry</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave: White → Rich Dark Pink Subscriber Benefits Band -->
+    <div class="wave-divider" style="background: var(--sb-white);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#A83262" d="M0,34 C360,0 740,66 1120,26 C1290,10 1390,26 1440,36 L1440,60 L0,60 Z"></path></svg>
+    </div>
+
+    <!-- 3. Subscriber Benefits (Dark Pink Band) -->
+    <section class="section-pad featured-pink-band">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 620px;">
+          <span class="eyebrow eyebrow-on-pink"><i class="bi bi-award-fill"></i> <span data-i18n="tiffinPage.benefitsEyebrow">Subscriber Benefits</span></span>
+          <h2 class="section-title" data-i18n="tiffinPage.benefitsTitle">Why Subscribers Stay With Us</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="bi bi-arrow-repeat"></i></div>
+              <h3 data-i18n="tiffinPage.b1Title">Rotating Weekly Menu</h3>
+              <p data-i18n="tiffinPage.b1Desc">Fresh seasonal vegetables and varied dal/kadhi/kathol combinations so meals never feel repetitive.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="bi bi-pause-circle-fill"></i></div>
+              <h3 data-i18n="tiffinPage.b2Title">Easy Skip &amp; Pause</h3>
+              <p data-i18n="tiffinPage.b2Desc">Travelling or eating out? Simply message us on WhatsApp a day prior to pause your tiffin safely.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="bi bi-droplet-half"></i></div>
+              <h3 data-i18n="tiffinPage.b3Title">Homestyle Light Oil</h3>
+              <p data-i18n="tiffinPage.b3Desc">Prepared daily like your home kitchen — gentle on the stomach and suited for long-term everyday eating.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="bi bi-flower1"></i></div>
+              <h3 data-i18n="tiffinPage.b4Title">Jain Option Available</h3>
+              <p data-i18n="tiffinPage.b4Desc">No onion, no garlic and mild spice customizations available for monthly &amp; weekly subscribers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave: Dark Pink → Light Background -->
+    <div class="wave-divider" style="background: var(--sb-pink);" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#FFF9F2" d="M0,22 C380,66 760,0 1160,38 C1310,50 1395,38 1440,26 L1440,60 L0,60 Z"></path></svg>
+    </div>
+
+    <!-- 4. Delivery Information & WhatsApp Enquiry Form -->
+    <section class="section-pad bg-light-band" id="delivery-info">
+      <div class="container">
+        <div class="row align-items-start g-5">
+          <div class="col-lg-6 reveal">
+            <span class="eyebrow eyebrow-green"><i class="bi bi-truck"></i> <span data-i18n="tiffinPage.delivEyebrow">Delivery Information</span></span>
+            <h2 class="section-title" data-i18n="tiffinPage.delivTitle">Honest Delivery Within Our Serviceable Area</h2>
+            <p class="mb-4" data-i18n="tiffinPage.delivDesc">
+              To ensure your Gujarati food reaches warm, fresh and on time, we only deliver within our serviceable radius around our kitchen. Location availability is verified manually on WhatsApp before confirming subscriptions.
+            </p>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <div class="p-3 rounded-4 bg-white border h-100" style="border-color: var(--sb-cream-border) !important;">
+                  <small class="text-muted d-block" data-i18n="tiffinPage.statRadius">Serviceable Radius</small>
+                  <strong class="font-display fs-4 text-leaf js-delivery-radius">6 km</strong>
+                  <div class="small text-muted" data-i18n="tiffinPage.statRadiusSub">Editable in config.js</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-4 bg-white border h-100" style="border-color: var(--sb-cream-border) !important;">
+                  <small class="text-muted d-block" data-i18n="tiffinPage.statMin">Minimum Order</small>
+                  <strong class="font-display fs-4 text-leaf js-min-order">₹149</strong>
+                  <div class="small text-muted" data-i18n="tiffinPage.statMinSub">For single deliveries</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-4 bg-white border h-100" style="border-color: var(--sb-cream-border) !important;">
+                  <small class="text-muted d-block" data-i18n="tiffinPage.statBase">Base Delivery Fee</small>
+                  <strong class="font-display fs-4 text-leaf js-base-fee">₹25</strong>
+                  <div class="small text-muted" data-i18n="tiffinPage.statBaseSub">Depends on distance</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-4 bg-white border h-100" style="border-color: var(--sb-cream-border) !important;">
+                  <small class="text-muted d-block" data-i18n="tiffinPage.statPickup">Self-Pickup</small>
+                  <strong class="font-display fs-4 text-leaf" data-i18n="tiffinPage.statPickupVal">Available</strong>
+                  <div class="small text-muted" data-i18n="tiffinPage.statPickupSub">Prior confirmation</div>
+                </div>
+              </div>
+            </div>
+
+            <h3 class="h6 fw-bold mb-2" data-i18n="tiffinPage.areasHeading">Example Nearby Areas (Confirm Pin on WhatsApp):</h3>
+            <div class="d-flex flex-wrap gap-2 mb-3" id="deliveryAreaChips"></div>
+            <p class="small text-muted mb-0">
+              <i class="bi bi-shield-exclamation text-pink me-1"></i>
+              <span data-i18n="tiffinPage.delivDisclaimer">We do not promise delivery outside our actual serviceable area. Distance-based delivery charges apply for both daily tiffins and bulk orders.</span>
+            </p>
+          </div>
+
+          <div class="col-lg-6 reveal" id="tiffin-form">
+            <div class="form-card">
+              <span class="eyebrow eyebrow-mustard mb-2"><i class="bi bi-whatsapp"></i> <span data-i18n="tiffinPage.formEyebrow">Quick Registration</span></span>
+              <h2 class="h3 font-display mb-1" data-i18n="tiffinPage.formTitle">Enquire / Subscribe on WhatsApp</h2>
+              <p class="small text-muted mb-4" data-i18n="tiffinPage.formDesc">Share your area and preferred plan — we will verify delivery availability and send you this week's menu.</p>
+
+              <form id="tiffinEnquiryForm" novalidate>
+                <div class="mb-3">
+                  <label class="form-label" for="tiffinName" data-i18n="tiffinPage.lblName">Full Name *</label>
+                  <input type="text" class="form-control" id="tiffinName" maxlength="80" autocomplete="name" data-i18n-placeholder="tiffinPage.phName" placeholder="Your full name" required>
+                  <div class="invalid-feedback" data-i18n="tiffinPage.errName">Please enter your name.</div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="tiffinPhone" data-i18n="tiffinPage.lblPhone">WhatsApp / Mobile Number *</label>
+                  <input type="tel" class="form-control" id="tiffinPhone" maxlength="10" inputmode="numeric" autocomplete="tel" data-i18n-placeholder="tiffinPage.phPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                  <div class="invalid-feedback" data-i18n="tiffinPage.errPhone">Enter a valid 10-digit mobile number.</div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="tiffinPlan" data-i18n="tiffinPage.lblPlan">Select Tiffin Plan *</label>
+                  <select class="form-select" id="tiffinPlan"></select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="tiffinStartDate" data-i18n="tiffinExtra.startDateLabel">Preferred Start Date *</label>
+                  <input type="date" class="form-control" id="tiffinStartDate">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="tiffinArea" data-i18n="tiffinPage.lblArea">Delivery Area &amp; Landmark (Ahmedabad) *</label>
+                  <input type="text" class="form-control" id="tiffinArea" maxlength="180" autocomplete="street-address" data-i18n-placeholder="tiffinPage.phArea" placeholder="e.g. Navrangpura, near Commerce Six Roads" required>
+                  <div class="invalid-feedback" data-i18n="tiffinPage.errArea">Please enter your delivery area.</div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" for="tiffinNotes" data-i18n="tiffinPage.lblNotes">Dietary Preference / Notes (Optional)</label>
+                  <textarea class="form-control" id="tiffinNotes" rows="2" maxlength="240" data-i18n-placeholder="tiffinPage.phNotes" placeholder="e.g. Jain food, less spicy, starting Monday"></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp w-100 btn-lg">
+                  <i class="bi bi-whatsapp"></i> <span data-i18n="tiffinPage.submitBtn">Confirm Availability on WhatsApp</span>
+                </button>
+                <p class="small text-muted text-center mt-2 mb-0"><i class="bi bi-shield-check text-leaf me-1"></i>WhatsApp opens to official number <strong>+91 8128400804</strong>. Please press <strong>Send</strong> manually inside WhatsApp. Opening WhatsApp does not confirm an order.</p>
+                <div id="tiffinFormFeedback" class="d-none"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sawtooth Geometric Divider -->
+    <div class="sawtooth-divider" aria-hidden="true"></div>
+
+    <!-- 5. Delivery, Pickup & Business Policies -->
+    <section class="section-pad bg-white-band" id="policies">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 660px;">
+          <span class="eyebrow"><i class="bi bi-shield-check"></i> <span data-i18n="policiesSection.eyebrow">Policies &amp; Transparency</span></span>
+          <h2 class="section-title" data-i18n="policiesSection.title">Delivery, Pickup &amp; Business Policies</h2>
+          <p class="section-subtitle mx-auto" data-i18n="policiesSection.subtitle">Clear, honest rules so you always know what to expect before ordering or starting a tiffin plan.</p>
+        </div>
+        <div class="row g-4" id="policiesGrid"></div>
+        <div class="text-center mt-5">
+          <a href="#" class="btn btn-whatsapp btn-lg" data-wa-link data-wa-key="policiesSection.verifyWa">
+            <i class="bi bi-whatsapp"></i> <span data-i18n="policiesSection.verifyBtn">Verify Delivery Area on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Premium 3-Band Footer -->
+  <footer class="site-footer">
+    <div class="footer-top-bar">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-7 text-center text-lg-start">
+            <h3 class="h4 font-display text-white mb-1" data-i18n="uiTransform.footerCtaTitle">Hungry for Ghar Jevu Gujarati Food?</h3>
+            <p class="small mb-0" style="color: rgba(255,255,255,0.78);" data-i18n="uiTransform.footerCtaSub">Ask for today's fresh lunch &amp; dinner sabzi menu directly on WhatsApp.</p>
+          </div>
+          <div class="col-lg-5 text-center text-lg-end">
+            <a href="#" class="btn btn-mustard btn-lg" data-wa-link data-wa-key="dailyFresh.waText">
+              <i class="bi bi-whatsapp"></i> <span data-i18n="uiTransform.footerCtaBtn">Get Today's Menu</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="brand-wrap mb-3">
+              <img src="images/brand/logo-horizontal-light.svg" alt="Satvik Bhojan — Authentic Gujarati Homemade" class="site-logo-footer" width="240" height="49">
+            </div>
+            <p class="small mb-3" style="color: rgba(255,255,255,0.78); max-width: 330px;" data-i18n="brand.footerDesc"></p>
+            <div class="d-flex gap-2">
+              <a href="#" class="social-circle" data-social="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="social-circle" data-social="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-circle" data-wa-link data-wa-key="whatsappTemplates.generic" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <h5 data-i18n="common.quickLinks">Quick Links</h5>
+            <ul class="footer-links">
+              <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+              <li><a href="menu.html" data-i18n="nav.menu">Our Menu</a></li>
+              <li><a href="tiffin-service.html" data-i18n="nav.tiffin">Tiffin Service</a></li>
+              <li><a href="bulk-orders.html" data-i18n="nav.bulk">Bulk Orders</a></li>
+              <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+              <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <h5 data-i18n="uiTransform.footerCatsHeading">Food Categories</h5>
+            <ul class="footer-links">
+              <li><a href="menu.html?cat=tiffin-lunch&search=Thali" data-i18n="homeCategories.gujarati-thali.title">Gujarati Thali</a></li>
+              <li><a href="menu.html?cat=tiffin-lunch" data-i18n="homeCategories.lunch-tiffin.title">Lunch Tiffin</a></li>
+              <li><a href="menu.html?cat=tiffin-dinner" data-i18n="homeCategories.dinner-tiffin.title">Dinner Tiffin</a></li>
+              <li><a href="menu.html?cat=thepla" data-i18n="homeCategories.thepla-combos.title">Thepla &amp; Combos</a></li>
+              <li><a href="menu.html?cat=bhakri" data-i18n="homeCategories.bhakri-combos.title">Bhakri &amp; Combos</a></li>
+              <li><a href="menu.html?cat=snacks" data-i18n="homeCategories.gujarati-snacks.title">Gujarati Snacks</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 col-lg-3">
+            <h5 data-i18n="uiTransform.footerTimingsHeading">Timings &amp; Contact</h5>
+            <ul class="footer-links small">
+              <li class="d-flex gap-2 align-items-start"><i class="bi bi-geo-alt-fill text-warning mt-1"></i><span><span class="js-address-line1"></span>, <span class="js-address-line2"></span></span></li>
+              <li class="d-flex gap-2 align-items-center"><i class="bi bi-whatsapp text-warning"></i><a href="#" data-wa-link data-wa-key="whatsappTemplates.generic" class="js-wa-display"></a></li>
+              <li class="d-flex gap-2 align-items-center"><i class="bi bi-envelope-fill text-warning"></i><span class="js-email-display"></span></li>
+              <li class="d-flex gap-2 align-items-start"><i class="bi bi-clock-fill text-warning mt-1"></i><span class="js-hours"></span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 text-center text-md-start">
+        <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap">
+          <span class="veg-indicator" title="100% Pure Vegetarian"></span>
+          <span>&copy; <span class="js-current-year">2026</span> <strong class="text-white js-brand-name">Satvik Bhojan</strong>. <span data-i18n="common.allRights">All rights reserved.</span></span>
+        </div>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <span class="js-fssai-number"></span>
+          <a href="tiffin-service.html#policies" data-i18n="uiTransform.footerPoliciesLink">Delivery &amp; Policies</a>
+          <a href="index.html#faq" data-i18n="uiTransform.footerFaqLink">FAQs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/config.js"></script>
+  <script src="js/security.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/translations-enhancements.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/enhancements.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

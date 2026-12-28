@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 88" width="432" height="88" role="img" aria-label="Satvik Bhojan">
+  <title>Satvik Bhojan — Horizontal Brand Logo</title>
+  <!-- Left Emblem Seal -->
+  <g transform="translate(4, 4) scale(0.6667)">
+    <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#D6A62E" stroke-width="3.2"/>
+    <circle cx="60" cy="60" r="49.5" fill="none" stroke="#285B3A" stroke-width="1.6"/>
+    <g fill="#A83262">
+      <circle cx="60" cy="7.5" r="2.2"/>
+      <circle cx="60" cy="112.5" r="2.2"/>
+      <circle cx="7.5" cy="60" r="2.2"/>
+      <circle cx="112.5" cy="60" r="2.2"/>
+    </g>
+    <g fill="#D6A62E">
+      <circle cx="22.8" cy="22.8" r="1.8"/>
+      <circle cx="97.2" cy="22.8" r="1.8"/>
+      <circle cx="22.8" cy="97.2" r="1.8"/>
+      <circle cx="97.2" cy="97.2" r="1.8"/>
+    </g>
+    <circle cx="60" cy="20.5" r="2.6" fill="#D6A62E"/>
+    <path d="M58 63 C40 62 28 53 26 42 C38 43 49 50 58 63 Z" fill="#D6A62E"/>
+    <path d="M62 63 C80 62 92 53 94 42 C82 43 71 50 62 63 Z" fill="#D6A62E"/>
+    <path d="M59 62 C44 54 39 40 42 30 C52 35 58 47 59 62 Z" fill="#285B3A"/>
+    <path d="M61 62 C76 54 81 40 78 30 C68 35 62 47 61 62 Z" fill="#285B3A"/>
+    <path d="M60 25 C71 36.5 72.5 52 60 63 C47.5 52 49 36.5 60 25 Z" fill="#A83262" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M60 39 L63.2 46 L60 53 L56.8 46 Z" fill="#D6A62E"/>
+    <rect x="24" y="66.5" width="72" height="4.8" rx="2.4" fill="#D6A62E"/>
+    <path d="M29 72.5 H91 C90 86 78 92 60 92 C42 92 30 86 29 72.5 Z" fill="#285B3A"/>
+    <path d="M36 77.5 Q60 85.5 84 77.5" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.45"/>
+    <rect x="46" y="93.2" width="28" height="3.2" rx="1.6" fill="#D6A62E"/>
+  </g>
+
+  <!-- Right Wordmark (single text element with tspan for guaranteed spacing) -->
+  <text x="98" y="42" font-family="'Fraunces', Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" letter-spacing="1.8">
+    <tspan fill="#285B3A">SATVIK</tspan>
+    <tspan dx="10" fill="#A83262" font-weight="600">BHOJAN</tspan>
+  </text>
+
+  <!-- Ornamental Divider & Subtitle -->
+  <line x1="99" y1="53" x2="414" y2="53" stroke="#D6A62E" stroke-width="1.45" opacity="0.9"/>
+  <circle cx="99" cy="53" r="2.4" fill="#A83262"/>
+  <circle cx="414" cy="53" r="2.4" fill="#A83262"/>
+  <text x="256" y="71" text-anchor="middle" font-family="'DM Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.8" fill="#285B3A">AUTHENTIC GUJARATI HOMEMADE</text>
+</svg>
